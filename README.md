@@ -1,5 +1,5 @@
 # Collaboration Demo Project
-
+this project is currently in development stage.
 this project is used to practice Git and GitHub collaboration workflow.
 
 ## How to contribute 
