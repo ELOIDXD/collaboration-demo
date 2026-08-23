@@ -1,2 +1,4 @@
 Collaboration Demo Project
+user: get use name
+collaborators: add user 
 Version 1.0
