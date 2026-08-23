@@ -3,4 +3,4 @@ user: get user name
 error : no user name added
 retry: 5
 collaborators: add user
-Version 1.1
+Version 1.2
