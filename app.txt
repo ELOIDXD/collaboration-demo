@@ -1,5 +1,6 @@
 Collaboration Demo Project
 user: get user name
 error : no user name added
+retry: 5
 collaborators: add user
 Version 1.1
