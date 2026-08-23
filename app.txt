@@ -1,2 +1,5 @@
 Collaboration Demo Project
-Version 1.0
+user: get user name
+error : no user name added
+collaborators: add user
+Version 1.1
